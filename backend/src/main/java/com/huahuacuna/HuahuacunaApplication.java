@@ -10,7 +10,7 @@ import org.springframework.scheduling.annotation.EnableAsync;
  * Inicializa el servidor y carga todas las configuraciones.
  */
 @SpringBootApplication
-@EnableAsync //comment
+@EnableAsync //comment to disable async processing
 public class HuahuacunaApplication {
 
     public static void main(String[] args) {
